@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кристина Филиппова — аналитик данных</title>
+  <meta name="description" content="Портфолио Кристины Филипповой. Ритейл, продуктовая аналитика и BI. Проекты, интерактивные примеры, опыт и резюме.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Кристина Филиппова — аналитик данных">
+  <meta property="og:description" content="Ритейл, продуктовая аналитика и BI. Проекты с интерактивными примерами и резюме.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.2 5.7a2.1 2.1 0 0 0 2.6 0L20.5 6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2.5v13m-5-5 5 5 5-5M3.5 15.5v3a2.5 2.5 0 0 0 2.5 2.5h12a2.5 2.5 0 0 0 2.5-2.5v-3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M4.5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v.5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.9 3.35 2.77 10.37c-1.25.48-1.22 1.17-.23 1.48l4.64 1.46 10.76-6.78c.5-.31.95-.15.58.18l-8.74 7.88-.33 4.7c.5 0 .72-.22.99-.49l2.24-2.18 4.66 3.44c.86.47 1.47.22 1.68-.79L22.04 4.8c.3-1.18-.46-1.73-1.14-1.45Z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="36">Кристина Филиппова</a>
+      <nav id="nav" aria-label="Разделы сайта">
+        <a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#experience">Опыт</a>
+      </nav>
+      <a class="btn contact-btn" href="#contacts" aria-label="Связаться"><svg class="icon"><use href="#mail"/></svg><span>Связаться</span></a>
+      <button type="button" class="menu" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="job">
+      <div class="intro">
+        <div class="status">Открыта к предложениям</div>
+        <h1 id="job">Аналитик<br><span>данных</span></h1>
+        <p>Изучаю, как люди выбирают и покупают. Строю BI-дашборды для ритейла и&nbsp;проверяю продуктовые гипотезы.</p>
+        <div class="actions">
+          <a class="btn blue" href="#projects">Смотреть проекты</a>
+          <a class="btn outline" href="assets/Kristina-Filippova-CV.pdf" download><svg class="icon"><use href="#download"/></svg>Скачать резюме</a>
+        </div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <img src="assets/glass.webp" width="1448" height="1086" alt="" fetchpriority="high">
+      </div>
+    </section>
+    <section id="projects" class="projects wrap" aria-labelledby="projects-title">
+      <div class="section-top">
+        <h2 id="projects-title">Избранные проекты</h2>
+        <div class="filters" role="group" aria-label="Фильтр по инструменту">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="python" aria-pressed="false">Python</button>
+          <button type="button" data-filter="sql" aria-pressed="false">SQL</button>
+          <button type="button" data-filter="bi" aria-pressed="false">Power BI</button>
+          <button type="button" data-filter="excel" aria-pressed="false">Excel</button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <article class="project" data-group="python sql bi">
+          <div class="cover avia"><span><svg class="icon"><use href="#expand"/></svg></span></div>
+          <div class="meta">Python · SQL · Power BI · API</div><h3><button data-demo="avia" aria-haspopup="dialog">Aviasales Product Analytics Kit</button></h3>
+          <p>Мониторинг цен на авиабилеты и сравнение предложений из разных источников.</p>
+        </article>
+<article class="project" data-group="bi">
+          <div class="cover sales"><span><svg class="icon"><use href="#expand"/></svg></span></div>
+          <div class="meta">Power BI · DAX</div><h3><button data-demo="sales" aria-haspopup="dialog">Финансовый дашборд для ритейла</button></h3>
+          <p>Выручка, прибыль, маржа и средний чек в одном отчёте.</p>
+        </article>
+<article class="project" data-group="python">
+          <div class="cover scooter"><span><svg class="icon"><use href="#expand"/></svg></span></div>
+          <div class="meta">Python · pandas · Jupyter</div><h3><button data-demo="scooter" aria-haspopup="dialog">TBank Scooters EDA</button></h3>
+          <p>Анализ поездок на самокатах, распределений и аномалий в данных.</p>
+        </article>
+<article class="project" data-group="research">
+          <div class="cover hotel"><span><svg class="icon"><use href="#expand"/></svg></span></div>
+          <div class="meta">Гостиничный бизнес · Анализ сегментов</div><h3><button data-demo="hotel" aria-haspopup="dialog">Отмены бронирований отелей</button></h3>
+          <p>Сравнение доли отмен по каналам продаж и поиск сегментов риска.</p>
+        </article>
+      </div>
+      <div id="more">
+        <button data-demo="resto" data-group="sql python" aria-haspopup="dialog"><span>RestoDesk</span><small>SQL · Python · В разработке</small><svg class="icon"><use href="#expand"/></svg></button>
+        <button data-demo="cash" data-group="excel" aria-haspopup="dialog"><span>Движение денег в клининге</span><small>Excel · План и факт</small><svg class="icon"><use href="#expand"/></svg></button>
+        <button data-demo="estimate" data-group="excel" aria-haspopup="dialog"><span>Конфигуратор сметы</span><small>Excel · Автоматизация</small><svg class="icon"><use href="#expand"/></svg></button>
+      </div>
+      <div id="count" class="sr" role="status"></div>
+      <p class="demo-note">В каждом проекте есть интерактивный пример на демонстрационных данных.</p>
+    </section>
+    <section id="about" class="wrap split" aria-labelledby="about-title">
+      <h2 id="about-title">Обо мне</h2>
+      <div class="bio">
+        <p class="lead">Я Кристина. Занимаюсь аналитикой в&nbsp;ритейле, исследую поведение пользователей и создаю BI-отчёты.</p>
+        <p>В аналитику я пришла через переподготовку в SkyPro. Ещё во время учёбы начала применять новые знания в работе. Мне знакома и операционная сторона бизнеса — закупки, документы и автоматизация согласований.</p>
+        <p>Работаю с реальными данными. Ищу пропуски и дубли, проверяю граничные случаи. Если показатель резко изменился, выясняю, что произошло и можно ли доверять данным. Довожу задачу от первого запроса до отчёта, который команда может обновлять сама.</p>
+        <p>Объясняю результаты на языке решений. Если после скидки выросла выручка, я проверяю ещё и прибыль. Так можно понять, стоит ли продлевать акцию.</p>
+        <dl class="skills">
+          <div><dt>Данные</dt><dd>SQL, PostgreSQL, Python, pandas, API</dd></div>
+          <div><dt>Визуализация</dt><dd>Power BI, Analytic Workspace, Excel, DAX, Power Query, Python</dd></div>
+          <div><dt>Исследования</dt><dd>A/B-тесты, когортный анализ, конверсия, удержание клиентов</dd></div>
+        </dl>
+        <details class="process">
+          <summary>Как я работаю с ИИ</summary>
+          <p>Использую ИИ как второго участника разбора. Вместе мы писали и оптимизировали SQL-запросы, проверяли логику JOIN, разбирали продуктовые метрики и A/B-тесты. Крупный проект для портфолио собирали по шагам. На каждом этапе я тестировала результат, выясняла причины ошибок и проверяла исправления.</p>
+          <p>При подготовке к собеседованиям с помощью ИИ разбираю тестовые задания, дорабатываю резюме и пишу сопроводительные письма для откликов.</p>
+        </details>
+      </div>
+    </section>
+    <section id="experience" class="wrap split" aria-labelledby="exp-title">
+      <div><h2 id="exp-title">Опыт</h2><a class="text-link" href="assets/Kristina-Filippova-CV.pdf" download><svg class="icon"><use href="#download"/></svg>Резюме в PDF</a></div>
+      <div class="history">
+        <article>
+          <div class="time">Октябрь 2025 — сентябрь 2026</div>
+          <h3>ГК «МАКС»</h3>
+          <div class="role">Аналитик данных в ритейле</div>
+          <p>Мои отчёты ежедневно открывают тысячи пользователей приложения в России, Узбекистане и Казахстане. Я работала с наборами данных объёмом <strong>более миллиона строк</strong>.</p>
+          <p>Перевела регулярную отчётность в Power BI и сократила время подготовки <strong>с 2 часов до 10 минут</strong>. Автоматизировала загрузку клиентских данных на SQL. Вместе с разработчиками разбирала расхождения в отчётах.</p>
+        </article>
+        <article>
+          <div class="time">Март 2025 — март 2026</div>
+          <h3>SkyPro</h3>
+          <div class="role">Профессиональная переподготовка по аналитике данных</div>
+          <p>На практике анализировала покупки в интернет-магазине с помощью SQL и Python, изучала конверсию и удержание игроков, рассчитывала юнит-экономику сети фитнес-клубов.</p>
+        </article>
+        <article>
+          <div class="time">Март 2024 — сентябрь 2025</div>
+          <h3>Проектная работа</h3>
+          <div class="role">Аналитика и автоматизация отчётности</div>
+          <p>Настроила обновление отчётов в Excel с помощью Power Query, формул и макросов. Подготовка занимала <strong>20 минут вместо 4 часов</strong>. Анализировала заказы, выручку и повторные покупки.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contacts" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <h2 id="contact-title">Связаться <br>со мной</h2>
+        <div class="contact-body">
+          <p>Рассматриваю удалённую работу и отдельные проекты. Пришлите описание вакансии или расскажите, какую задачу нужно решить.</p>
+          <div class="contact-line">
+            <a href="mailto:kristinafilippova0@icloud.com"><svg class="icon"><use href="#mail"/></svg>kristinafilippova0@icloud.com</a>
+            <button type="button" id="copy-email" title="Скопировать почту" aria-label="Скопировать почту"><svg class="icon"><use href="#copy"/></svg></button>
+            <span id="copy-status" role="status"></span>
+          </div>
+          <div class="contact-line">
+            <a href="https://t.me/KristinaValerianovna" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#tg"/></svg>@KristinaValerianovna</a>
+          </div>
+        </div>
+      </div>
+      <footer class="wrap"><a href="#top" class="brand"><img src="assets/mark.svg" alt="" width="32" height="29">Кристина Филиппова</a><a href="https://github.com/Filippova-Kristina-Valerianovna" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#top">Наверх</a></footer>
+    </section>
+  </main>
+  <dialog id="case" aria-labelledby="case-name">
+    <div class="case-top"><span id="case-tech"></span><button aria-label="Закрыть проект" type="button" id="close-case"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="case-inner">
+      <h2 id="case-name"></h2>
+      <div id="case-summary"></div>
+      <div id="interactive"></div>
+      <div id="case-more"></div>
+      <div class="case-end"><a href="#contacts" class="btn blue">Обсудить задачу</a><button type="button" id="next-project">Следующий проект</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
