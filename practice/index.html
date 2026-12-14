@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Пиксик">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon180.png">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f8f8fc">
+<title>Пиксик · Репетиция собеседования</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script><script src="unlock.js" defer></script>
+</head>
+<body>
+<section id="gate" aria-labelledby="gateTitle" hidden>
+ <div class="card">
+  <div class="logo"><img alt="" src="icon.svg" width="38" height="38">Пиксик</div>
+  <h1 id="gateTitle">Личный тренажёр</h1>
+  <p class="sub">Отсканируй свой QR-код или вставь полную ссылку, чтобы открыть вопросы и примеры ответов.</p>
+  <form id="enter" autocomplete="off">
+   <label for="pass">Твоя ссылка</label>
+   <input type="password" id="pass" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="2048" placeholder="Вставь ссылку целиком" required>
+   <p role="status" id="gateError"></p>
+   <button class="primary" type="submit">Открыть тренажёр</button>
+  </form>
+  <p class="sub tiny">Ссылка даёт доступ к личным материалам. Храни её у себя.</p>
+ </div>
+</section>
+<noscript>Для тренировки включи JavaScript в браузере.</noscript>
+<div id="studio" hidden>
+
+<header><div class="wrap bar">
+<div class="logo"><img alt="" src="icon.svg" width="38" height="38">Пиксик</div>
+<nav aria-label="Режим"><button data-mode="practice" aria-current="page">Тренировка</button><button data-mode="live">На встрече</button><button data-mode="intro">Самопрезентация</button></nav>
+<div class="tools"><button id="phone" class="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg><span id="phoneLabel">На телефон</span></button><button id="history" class="ghost" aria-label="Мой прогресс"><i data-i="graph"></i><span>Мой прогресс</span></button></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<dialog id="modal" aria-labelledby="modalName"><div class="mBody"></div></dialog>
+<div id="toast" role="status"></div>
+<template id="bot">
+<div class="art" aria-hidden="true">
+<div class="orb"></div>
+<div class="soundlines"></div>
+<svg class="bot" viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="l1" x2=".28" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#fff"/><stop offset=".80" stop-color="#e0e0fc"/><stop offset="1" stop-color="#b3a5ed"/></linearGradient>
+<linearGradient id="purple" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#c5bfff"/><stop offset=".38" stop-color="#8364fa"/><stop offset=".7" stop-color="#5937d3"/><stop offset="1" stop-color="#352196"/></linearGradient>
+<radialGradient id="screen" cx=".23" cy="0" r=".9"><stop stop-color="#4f4a91"/><stop offset=".63" stop-color="#211e48"/><stop offset="1" stop-color="#13102c"/></radialGradient>
+<linearGradient id="eye" x2=".1" y2="1"><stop stop-color="#f8ffff"/><stop offset="1" stop-color="#63e8ff"/></linearGradient>
+<radialGradient id="rim" cx=".36" cy=".29" r=".79"><stop stop-color="#fff"/><stop offset=".54" stop-color="#eeebff"/><stop offset=".91" stop-color="#b1a6f1"/><stop offset="1" stop-color="#f0ebff"/></radialGradient>
+<filter id="blur" x="-60%" y="-70%" width="220%" height="250%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse fill="#523bbd" opacity=".23" cx="180" cy="238" rx="68" ry="7" filter="url(#blur)"/>
+<g class="float">
+<path d="M143 178 Q113 205 150 224 Q181 239 211 222 Q246 198 215 174" fill="url(#rim)"/>
+<path d="M142 187 Q179 211 220 188" stroke="#7667c9" stroke-width="8" opacity=".32" fill="none" filter="url(#blur)"/>
+<g fill="url(#rim)">
+<ellipse cx="113" cy="198" rx="14" ry="22" transform="rotate(31 113 198)"/>
+<ellipse cx="247" cy="198" rx="14" ry="22" transform="rotate(-31 247 198)"/>
+</g>
+<rect x="168" y="207" width="24" height="8" rx="4" fill="url(#purple)"/>
+<g class="head">
+<path d="M179 54 Q178 32 191 20" fill="none" stroke="#7456e8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="193" cy="18" r="11" fill="url(#purple)"/><circle cx="190" cy="15" r="3" fill="white" opacity=".8"/>
+<path d="M72 123 Q71 33 179 34 Q291 33 289 126" fill="none" stroke="url(#purple)" stroke-width="12"/>
+<path fill="url(#rim)" d="M74 125 C74 61 119 42 180 42 C245 42 285 64 286 125 C287 183 238 195 180 195 C110 195 73 175 74 125Z"/>
+<g fill="url(#purple)"><rect x="56" y="95" width="34" height="65" rx="17"/><rect x="270" y="95" width="34" height="65" rx="17"/></g>
+<g fill="#e1dcff" opacity=".76"><rect x="60" y="105" width="6" height="34" rx="3"/><rect x="294" y="105" width="5" height="34" rx="3"/></g>
+<path d="M93 128 C93 86 122 73 180 73 C238 73 267 86 267 128 C267 164 233 178 180 178 C126 178 93 164 93 128Z" fill="url(#screen)" stroke="#b2abec" stroke-width="4"/>
+<path d="M106 115 Q110 84 171 84" fill="none" stroke="#bbbaff" stroke-width="3" opacity=".25" stroke-linecap="round"/>
+<g fill="#66cdff" filter="url(#blur)" opacity=".55"><ellipse cx="146" cy="124" rx="10" ry="14"/><ellipse cx="214" cy="124" rx="10" ry="14"/></g>
+<g fill="url(#eye)" class="eyes"><rect x="136" y="109" width="19" height="29" rx="9.5"/><rect x="205" y="109" width="19" height="29" rx="9.5"/></g>
+<g fill="#f3a5d6" opacity=".85"><ellipse cx="124" cy="143" rx="8" ry="3"/><ellipse cx="236" cy="143" rx="8" ry="3"/></g>
+<path class="mouth" d="M169 143 Q180 156 191 143" stroke="#b0f3ff" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M284 143 Q285 182 239 182" stroke="#4931a4" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="222" y="175" width="27" height="13" rx="6.5" transform="rotate(-8 235 182)" fill="url(#purple)"/>
+</g></g></svg></div>
+</template>
+<dialog id="phonePanel" aria-labelledby="accessTitle">
+<div class="mBody">
+ <div class="row"><h2 id="accessTitle">Пиксик на телефоне</h2><button class="round" id="closePhone" aria-label="Закрыть окно">✕</button></div>
+ <p id="saveInfo"></p>
+ <button class="primary" id="remember">Запомнить на этом устройстве</button>
+ <button class="primary" id="nativeInstall" hidden>Установить приложение</button>
+ <div id="installInfo">
+  <p><strong>iPhone</strong> · В Safari нажми «Поделиться» → «На экран „Домой“» → «Добавить».</p>
+  <p style="margin-top:10px"><strong>Android</strong> · В меню Chrome выбери «Установить и создать ярлык» или «Добавить на главный экран».</p>
+ </div>
+ <p class="sub">Если значок откроет экран доступа, вставь полную ссылку и запомни её ещё раз внутри приложения. Доступ по ссылке есть у каждого, кто её получит.</p>
+ <button class="outline" id="copyLink">Скопировать мою ссылку</button>
+ <input id="fallback" readonly hidden aria-label="Моя ссылка">
+ <p role="status" id="phoneStatus"></p>
+ <p class="tiny" id="cacheHint"></p>
+ <button class="link exit" id="forget" hidden>Забыть доступ и закрыть тренировку</button>
+</div>
+</dialog>
+</div>
+</body></html>
